@@ -1,0 +1,25 @@
+# Node
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dataset files
+data/
